@@ -1,0 +1,3 @@
+import Link from 'next/link';
+import {site} from '@/content/site';
+export default function Footer(){return <footer className="footer"><div className="container footer-grid"><div><div className="footer-brand">同仁会<span>DOJINKAI KARATE</span></div><p>全日本空手道松濤館野口会 同仁会</p><p className="muted">空手を通じて、心と体を育む。</p></div><div><h3>MENU</h3><div className="footer-links"><Link href="/about">同仁会について</Link><Link href="/program">稽古内容</Link><Link href="/schedule">稽古場所・時間</Link><Link href="/contact">お問い合わせ</Link></div></div><div><h3>DOJO</h3><p>{site.venue}</p><p>{site.address}</p><Link className="footer-contact" href="/contact">見学・無料体験のお申し込み →</Link></div></div><div className="container copyright">© {new Date().getFullYear()} {site.name}</div></footer>}
