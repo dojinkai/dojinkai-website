@@ -1,6 +1,7 @@
 export const site = {
   name: '全日本空手道松濤館野口会 同仁会',
   shortName: '同仁会',
+  contactEmail: 'kato665@yahoo.co.jp',
   tagline: '空手に先手なし。',
   subTagline: '何歳からでも、始められる。',
   heroImage: '/images/dojo-group-activity.webp', // 同仁会の実際の活動・集合写真
